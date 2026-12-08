@@ -30,9 +30,11 @@ PROCEDURE
 8. Position and arrange the generated views properly on the drawing sheet so that the final drawing is clear and easy to understand.
 
 SKETCH
+
 <img width="1193" height="818" alt="Screenshot 2026-12-06 175024" src="https://github.com/user-attachments/assets/386ec1dd-436f-42df-b232-50f6d9115c43" />
 
 OUTPUT
+
 <img width="768" height="688" alt="Screenshot 2026-12-08 180117" src="https://github.com/user-attachments/assets/a8bef591-af14-4c72-a0d7-3f7d11fa42d7" />
 
 The completed two-dimensional drawing with the required dimensions and corresponding engineering drawing views.
